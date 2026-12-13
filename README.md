@@ -37,7 +37,7 @@ portfolio/
 ├── script.js              # JavaScript functionality
 ├── README.md              # Project documentation
 └── images/                # Assets directory
-    ├── bree.jpeg         # Profile/about image
+    ├── bree.jpeg         # Profile image
     └── bree_cv.pdf       # Downloadable resume
 ```
 
@@ -201,7 +201,7 @@ portfolio/
 - **Data Engineering & ETL**: Data pipeline and infrastructure
 
 ### 💼 Projects
-- **Stock Prediction Model**: ML-based financial forecasting
+- **pharmacy and drug sale forecasting**: Ml engineering
 - **Student Performance ETL**: Educational data pipeline
 - **Recommender System**: Hybrid recommendation engine
 
