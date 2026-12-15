@@ -69,7 +69,7 @@ portfolio/
 - **Header**: Professional introduction with typing animation
 - **About**: Personal story, skills, experience, and education with interactive tabs
 - **Services**: What I can do for clients (data analysis, ML, data engineering)
-- **Projects**: Featured work including stock prediction, ETL pipeline, and recommender system
+- **Projects**: Featured work across forecasting, data engineering, MLOps, and cloud analytics
 - **Contact**: Get in touch form and social media links
 
 ## 🎨 Color Scheme
@@ -201,9 +201,10 @@ portfolio/
 - **Data Engineering & ETL**: Data pipeline and infrastructure
 
 ### 💼 Projects
-- **pharmacy and drug sale forecasting**: Ml engineering
-- **Student Performance ETL**: Educational data pipeline
-- **Recommender System**: Hybrid recommendation engine
+- **[Pharmacy Drug Sales Forecasting](https://github.com/onchonga-programmer/pharmacy-forecasting-system)**: Compares SARIMA, Holt-Winters, and XGBoost across 8 drugs, with SHAP explanations and a Django serving layer
+- **[CDC Health Data Pipeline](https://github.com/onchonga-programmer/cdc_data_pipeline)**: Ingests US mortality data into a bronze, silver, and gold medallion layout using Airflow, PostgreSQL, idempotent upserts, and quality checks
+- **[Hospital Readmission Risk Predictor](https://github.com/onchonga-programmer/readmission_prediction)**: An 8-service Docker Compose system with XGBoost, MLflow, FastAPI, and SHAP explanations
+- **[Global Malaria Burden Forecasting](https://github.com/onchonga-programmer)**: Cloud-native forecasting pipeline using dbt, XGBoost, Prophet, FastAPI, and Streamlit
 
 ### 📞 Contact
 - **Contact Information**: Email and phone details
